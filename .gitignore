@@ -1,0 +1,14 @@
+﻿node_modules/
+*.db
+.env
+*.db-shm
+*.db-wal
+coverage/
+dist/
+*.sqlite
+*.sqlite3
+*.log
+.npm-cache/
+.tmp/
+Thumbs.db
+Desktop.ini
